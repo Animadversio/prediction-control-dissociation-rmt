@@ -3,6 +3,8 @@
 Code accompanying the paper
 
 > **When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction–Control Dissociation**
+>
+> Binxu Wang, Jacob S. Prince, Margaret S. Livingstone, Talia Konkle, Cengiz Pehlevan. ICLR 2027.
 
 A ridge model that predicts responses well on natural inputs can still fail when
 its own gradient is used to *control* the response (feature accentuation). This
@@ -131,11 +133,13 @@ tests, so the diagnostic can be applied to any differentiable encoder.
 ## Citation
 
 ```bibtex
-@inproceedings{wang_prediction_control_dissociation,
+@inproceedings{wang2027prediction,
   title     = {When Good Brain Predictors Make Bad Brain Controllers:
                A Regression Theory of Prediction--Control Dissociation},
-  author    = {Wang, Binxu},
-  booktitle = {International Conference on Learning Representations (ICLR)}
+  author    = {Wang, Binxu and Prince, Jacob S. and Livingstone, Margaret S.
+               and Konkle, Talia and Pehlevan, Cengiz},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
 
