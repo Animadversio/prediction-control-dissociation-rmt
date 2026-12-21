@@ -131,11 +131,11 @@ tests, so the diagnostic can be applied to any differentiable encoder.
 ## Citation
 
 ```bibtex
-@inproceedings{prediction_control_dissociation,
-  title  = {When Good Brain Predictors Make Bad Brain Controllers:
-            A Regression Theory of Prediction--Control Dissociation},
-  author = {Anonymous},
-  year   = {2026}
+@inproceedings{wang_prediction_control_dissociation,
+  title     = {When Good Brain Predictors Make Bad Brain Controllers:
+               A Regression Theory of Prediction--Control Dissociation},
+  author    = {Wang, Binxu},
+  booktitle = {International Conference on Learning Representations (ICLR)}
 }
 ```
 

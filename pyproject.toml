@@ -9,6 +9,7 @@ description = "Random-matrix theory of prediction-control dissociation in ridge 
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
+authors = [{ name = "Binxu Wang" }]
 dependencies = [
     "numpy", "scipy", "pandas", "matplotlib", "scikit-learn", "torch",
     "tqdm", "threadpoolctl",
