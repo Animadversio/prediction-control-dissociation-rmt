@@ -1,0 +1,13 @@
+# Versions used for the paper: Python 3.10, PyTorch 2.4, NumPy 2.0, SciPy 1.14,
+# pandas 2.2, scikit-learn 1.6, Matplotlib 3.8. Newer releases also pass the tests.
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+torch
+tqdm
+threadpoolctl
+pytest
+jupyter
+ipywidgets

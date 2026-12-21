@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.DS_Store
+.pytest_cache/
+
+# Data, bulk caches and logs are never versioned (see docs/DATA.md)
+data/
+logs/
+*.npy
+*.npz
+!tables/*.npz
+
+# Generated figures; rerun the scripts to recreate them
+figures/**
+!figures/**/
+!figures/**/.gitkeep
+
+# Notebook caches, except the small plot-ready tables shipped with the repo
+notebooks/outputs/**
+!notebooks/outputs/
+!notebooks/outputs/pixel_ridge/
+!notebooks/outputs/pixel_ridge/81ff70222c55d53a/
+!notebooks/outputs/pixel_ridge/vanhateren_regularization_paths/
+!notebooks/outputs/pixel_ridge/vanhateren_selection_estimation/
+!notebooks/outputs/pixel_ridge/*/*.csv
+!notebooks/outputs/pixel_ridge/*/*.json
